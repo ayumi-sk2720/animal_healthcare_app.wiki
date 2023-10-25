@@ -190,8 +190,11 @@ mysql> show tables;
 4 rows in set (0.00 sec)
 ```
 ### ToDoアプリの環境構築は完了です！
-開発に際し、最低限のDockerコマンドは上記のとおりです！
-さあ、開発を始めましょう！
-Dockerについて詳しく知りたい場合は、以下参照
-TBD
+開発に際し、最低限のDockerコマンドは上記のとおりです！さあ、開発を始めましょう！  
+Dockerについて詳しく知りたい場合は、以下参照. 
+
+{metaliftのURL}の屋上エリア.  
+<img width="435" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/b04ed1dd-292b-4355-b144-772399c555b6"><img width="460" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/0cbe97a3-c281-4b1e-b173-1732c8e22817">
+
+
 
