@@ -58,6 +58,10 @@ $ vue-cli-service serve
   - Network: http://172.18.0.5:8080/
 
 ```
+
+![image](https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1e26609b-1408-45cf-8d90-962f96988456)
+
+
 ### APIコンテナに入り、マイグレーションを実行します
 
 ```sh
