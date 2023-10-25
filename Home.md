@@ -68,6 +68,18 @@ Module not found: Error: Can't resolve 'axios' in '/vue/src/views'
 
 webpack compiled with 1 error
 ```
+1. APIコンテナに入り、マイグレーションを実行します
+
+```sh
+ohbay@SRC-NPC-MAC-054 animal_healthcate_vue3 % make exec-api
+docker-compose exec api /bin/bash
+root@01a59fc47791:/go/src/app# sql-migrate up
+Applied 2 migrations
+root@01a59fc47791:/go/src/app# go run integration/seed/pets_seed.go
+root@01a59fc47791:/go/src/app# go run integration/seed/schedules_seed.go
+root@01a59fc47791:/go/src/app# exit
+exit
+```
 1. [GET系API] RestToolを使用し、APIの動作確認を行う
 <img width="823" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1410b829-c1a7-4150-9596-c65cd61d44d6">
 
@@ -128,8 +140,6 @@ webpack compiled with 1 error
   ]
 }
 ```
-
-
 1. [POST系API] RestToolを使用し、APIの動作確認を行う
 <img width="801" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/d9b36555-a33a-4f6d-aa61-6cad953da660">
 
@@ -142,3 +152,45 @@ webpack compiled with 1 error
     "location": "サンプルペットショップ0"
 }
 ```
+1. DBコンテナに入り、任意のSQLを実行してください
+（例）
+```sh
+ohbay@SRC-NPC-MAC-054 animal_healthcate_vue3 % make exec-db
+docker-compose exec db /bin/bash
+bash-4.2# mysql -uroot -p
+Enter password: // パスワードは、docker-compose.yml参照
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 8
+Server version: 5.7.43 MySQL Community Server (GPL)
+
+Copyright (c) 2000, 2023, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> use dev;
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+mysql> show tables;
++-----------------+
+| Tables_in_dev   |
++-----------------+
+| gorp_migrations |
+| pets            |
+| schedules       |
+| users           |
++-----------------+
+4 rows in set (0.00 sec)
+```
+1. ToDoアプリの環境構築は完了です！
+開発に際し、最低限のDockerコマンドは上記のとおりです！
+さあ、開発を始めましょう！
+
+Dockerについて詳しく知りたい場合は、以下参照
+TBD
+
