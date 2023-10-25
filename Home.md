@@ -28,7 +28,7 @@ f851b321ec57   mysql:5.7                              "docker-entrypoint.s…"  
 3a5878502b18   animal_healthcate_vue3_vue             "docker-entrypoint.s…"   23 minutes ago   Up 17 seconds   0.0.0.0:3000->8080/tcp              vue-container
 ```
 
-### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する
+### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する | ⭐️バグあり
 ```sh
 $ make exec-vue
 # yarn
