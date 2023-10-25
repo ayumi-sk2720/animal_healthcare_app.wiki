@@ -28,49 +28,35 @@ f851b321ec57   mysql:5.7                              "docker-entrypoint.s…"  
 3a5878502b18   animal_healthcate_vue3_vue             "docker-entrypoint.s…"   23 minutes ago   Up 17 seconds   0.0.0.0:3000->8080/tcp              vue-container
 ```
 
-### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する | ⭐️バグあり
+### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する
 ```sh
 $ make exec-vue
 # yarn
 # yarn run serve
-1.ブラウザで`http://localhost:3000/`にアクセスし、確認する ⭐️バグあり
-```sh
-root@3a5878502b18:/vue/src# yarn run serve
 yarn run v1.22.19
 $ vue-cli-service serve
  INFO  Starting development server...
 
 
- ERROR  Failed to compile with 1 error                                                                                                                     7:24:17 AM
-
- error  in ./src/views/Info.vue?vue&type=script&lang=js
-
-Module not found: Error: Can't resolve 'axios' in '/vue/src/views'
-
-ERROR in ./src/views/Info.vue?vue&type=script&lang=js (./node_modules/babel-loader/lib/index.js??clonedRuleSet-40.use[0]!./node_modules/vue-loader/dist/index.js??ruleSet[0].use[0]!./src/views/Info.vue?vue&type=script&lang=js) 1:0-26
-Module not found: Error: Can't resolve 'axios' in '/vue/src/views'
- @ ./src/views/Info.vue?vue&type=script&lang=js 1:0-196 1:0-196 1:197-382 1:197-382
- @ ./src/views/Info.vue 2:0-55 3:0-50 3:0-50 6:49-55
- @ ./src/router/index.js 2:0-37 8:13-17 12:13-17
- @ ./src/main.js 3:0-30 5:19-25
-
-webpack compiled with 1 error
+ DONE  Compiled successfully in 27974ms                                                                                                                    8:04:13 AM
 
 
- ERROR  Failed to compile with 1 error                                                                                                                     7:24:18 AM
+  App running at:
+  - Local:   http://localhost:8080/
+  - Network: http://172.18.0.5:8080/
 
- error  in ./src/views/Info.vue?vue&type=script&lang=js
+  Note that the development build is not optimized.
+  To create a production build, run yarn build.
 
-Module not found: Error: Can't resolve 'axios' in '/vue/src/views'
 
-ERROR in ./src/views/Info.vue?vue&type=script&lang=js (./node_modules/babel-loader/lib/index.js??clonedRuleSet-40.use[0]!./node_modules/vue-loader/dist/index.js??ruleSet[0].use[0]!./src/views/Info.vue?vue&type=script&lang=js) 1:0-26
-Module not found: Error: Can't resolve 'axios' in '/vue/src/views'
- @ ./src/views/Info.vue?vue&type=script&lang=js 1:0-196 1:0-196 1:197-382 1:197-382
- @ ./src/views/Info.vue 2:0-55 3:0-50 3:0-50 6:49-55
- @ ./src/router/index.js 2:0-37 8:13-17 12:13-17
- @ ./src/main.js 3:0-30 5:19-25
 
-webpack compiled with 1 error
+ DONE  Compiled successfully in 295ms                                                                                                                      8:04:13 AM
+
+
+  App running at:
+  - Local:   http://localhost:8080/
+  - Network: http://172.18.0.5:8080/
+
 ```
 ### APIコンテナに入り、マイグレーションを実行します
 
