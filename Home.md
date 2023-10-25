@@ -27,7 +27,7 @@ f851b321ec57   mysql:5.7                              "docker-entrypoint.s…"  
 ```
 
 ### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する
-```
+```sh
 $ make exec-vue
 # yarn
 # yarn run serve
