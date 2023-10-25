@@ -2,6 +2,7 @@
 
 {以下の内容については、後ほど研修用リポジトリの内容に変更する}
 
+### git clone >>> dockerbuildまで
 1. `git clone https://github.com/ayumi-sk2720/animal_healthcare_app.git`
 1. `cd animal_healthcare_app`
 1. `sudo make`
@@ -24,7 +25,8 @@ CONTAINER ID   IMAGE                                  COMMAND                  C
 f851b321ec57   mysql:5.7                              "docker-entrypoint.s…"   23 minutes ago   Up 43 seconds   33060/tcp, 0.0.0.0:3400->3306/tcp   animal_healthcate_vue3_db_1
 3a5878502b18   animal_healthcate_vue3_vue             "docker-entrypoint.s…"   23 minutes ago   Up 17 seconds   0.0.0.0:3000->8080/tcp              vue-container
 ```
-1. `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する
+
+### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する
 ```
 $ make exec-vue
 # yarn
@@ -68,7 +70,7 @@ Module not found: Error: Can't resolve 'axios' in '/vue/src/views'
 
 webpack compiled with 1 error
 ```
-1. APIコンテナに入り、マイグレーションを実行します
+### APIコンテナに入り、マイグレーションを実行します
 
 ```sh
 ohbay@SRC-NPC-MAC-054 animal_healthcate_vue3 % make exec-api
@@ -80,7 +82,7 @@ root@01a59fc47791:/go/src/app# go run integration/seed/schedules_seed.go
 root@01a59fc47791:/go/src/app# exit
 exit
 ```
-1. [GET系API] RestToolを使用し、APIの動作確認を行う
+### [GET系API] RestToolを使用し、APIの動作確認を行う
 <img width="823" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1410b829-c1a7-4150-9596-c65cd61d44d6">
 
 ```
@@ -140,7 +142,7 @@ exit
   ]
 }
 ```
-1. [POST系API] RestToolを使用し、APIの動作確認を行う
+### [POST系API] RestToolを使用し、APIの動作確認を行う
 <img width="801" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/d9b36555-a33a-4f6d-aa61-6cad953da660">
 
 `request body`
@@ -152,7 +154,7 @@ exit
     "location": "サンプルペットショップ0"
 }
 ```
-1. DBコンテナに入り、任意のSQLを実行してください
+### DBコンテナに入り、任意のSQLを実行してください
 （例）
 ```sh
 ohbay@SRC-NPC-MAC-054 animal_healthcate_vue3 % make exec-db
@@ -187,7 +189,7 @@ mysql> show tables;
 +-----------------+
 4 rows in set (0.00 sec)
 ```
-1. ToDoアプリの環境構築は完了です！
+### ToDoアプリの環境構築は完了です！
 開発に際し、最低限のDockerコマンドは上記のとおりです！
 さあ、開発を始めましょう！
 Dockerについて詳しく知りたい場合は、以下参照
