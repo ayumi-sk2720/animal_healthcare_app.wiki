@@ -28,37 +28,7 @@ f851b321ec57   mysql:5.7                              "docker-entrypoint.s…"  
 3a5878502b18   animal_healthcate_vue3_vue             "docker-entrypoint.s…"   23 minutes ago   Up 17 seconds   0.0.0.0:3000->8080/tcp              vue-container
 ```
 
-### `make exec-vue`でvueコンテナに入り、以下のコマンドを実行し、vueアプリを起動する
-```sh
-$ make exec-vue
-# yarn
-# yarn run serve
-yarn run v1.22.19
-$ vue-cli-service serve
- INFO  Starting development server...
-
-
- DONE  Compiled successfully in 27974ms                                                                                                                    8:04:13 AM
-
-
-  App running at:
-  - Local:   http://localhost:8080/
-  - Network: http://172.18.0.5:8080/
-
-  Note that the development build is not optimized.
-  To create a production build, run yarn build.
-
-
-
- DONE  Compiled successfully in 295ms                                                                                                                      8:04:13 AM
-
-
-  App running at:
-  - Local:   http://localhost:8080/
-  - Network: http://172.18.0.5:8080/
-
-```
-
+### ブラウザで`http://localhost:3000`にアクセスし、vueアプリの起動を確認する
 ![image](https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1e26609b-1408-45cf-8d90-962f96988456)
 
 
