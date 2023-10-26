@@ -28,8 +28,6 @@ f851b321ec57   mysql:5.7                              "docker-entrypoint.s…"  
 3a5878502b18   animal_healthcate_vue3_vue             "docker-entrypoint.s…"   23 minutes ago   Up 17 seconds   0.0.0.0:3000->8080/tcp              vue-container
 ```
 
-### ブラウザで`http://localhost:3000`にアクセスし、vueアプリの起動を確認する
-![image](https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1e26609b-1408-45cf-8d90-962f96988456)
 
 
 ### APIコンテナに入り、マイグレーションを実行します
@@ -44,6 +42,10 @@ root@01a59fc47791:/go/src/app# go run integration/seed/schedules_seed.go
 root@01a59fc47791:/go/src/app# exit
 exit
 ```
+
+### ブラウザで`http://localhost:3000`にアクセスし、vueアプリの起動を確認する
+![image](https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1e26609b-1408-45cf-8d90-962f96988456)
+
 ### [GET系API] RestToolを使用し、APIの動作確認を行う
 <img width="823" alt="image" src="https://github.com/ayumi-sk2720/animal_healthcare_app/assets/26809782/1410b829-c1a7-4150-9596-c65cd61d44d6">
 
